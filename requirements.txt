@@ -1,0 +1,8 @@
+PySide6
+opencv-python
+ultralytics
+numpy
+Pillow
+matplotlib
+pandas
+reportlab 
